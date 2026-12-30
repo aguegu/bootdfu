@@ -1,0 +1,52 @@
+{
+  "name": "bootdfu",
+  "version": "0.2.1",
+  "description": "Write firmware over USB DFU from Node and the browser: a CLI and a WebUSB library for DfuSe devices, and for bootdfu, a bootloader for WCH's CH582, CH583 and CH592",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "bootdfu": "src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./node": "./src/node.js"
+  },
+  "files": [
+    "src",
+    "releases.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "eslint --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aguegu/bootdfu.git"
+  },
+  "keywords": [
+    "dfu",
+    "dfuse",
+    "dfu-util",
+    "webusb",
+    "usb",
+    "firmware",
+    "bootloader",
+    "cli",
+    "wch",
+    "ch582",
+    "ch583",
+    "ch592",
+    "stm32"
+  ],
+  "dependencies": {
+    "commander": "^15.0.0",
+    "nrf-intel-hex": "^1.4.0",
+    "usb": "^2.19.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@stylistic/eslint-plugin": "5.10.0",
+    "eslint": "10.14.0",
+    "globals": "17.14.0"
+  }
+}
